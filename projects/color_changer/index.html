@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Changer</title>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+        }
+
+        .navbar {
+            height: 10%;
+            background-color: #f9f6f6;
+            display: flex;
+            text-align: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 3px;
+            margin-top: 0px;
+        }
+
+        .home,
+        .ytChannel {
+            height: 8%;
+            background-color: rgb(176, 205, 230);
+            width: 70px;
+            border-style: 3px solid black;
+            border-radius: 3px;
+            padding: 4px;
+            display: flex;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .ytChannel {
+            width: 150px;
+        }
+
+        a {
+            text-decoration: none;
+            color: black
+        }
+
+        .boxes {
+            height: 10rem;
+            max-width: 100%;
+            display: flex;
+            justify-content: center;
+            text-align: center;
+            gap: 1rem;
+            padding: 5px;
+        }
+        
+        .boxes p {
+            height: 6rem;
+            width: 6rem;
+            border: 2px solid black;
+        }
+    </style>
+</head>
+<body style="background-color: #212121; color:#fff">
+    <div class="navbar">
+        <div class="home">
+            <a href="#home">Home</a>
+        </div>
+        <div class="ytChannel">
+            <a href="#yt">YouTube Channel</a>
+        </div>
+    </div>
+    <div class="boxes">
+        <p class="red" style="background-color: rgb(226, 39, 39);"></p>
+        <p class="green" style="background-color: green;"></p>
+        <p class="white" style="background-color: white;"></p>
+        <p class="yellow" style="background-color: yellow;"></p>
+    </div>
+    <script>
+        let para = document.querySelectorAll('p');
+        let body = document.querySelector('body')
+        para.forEach((item) => {
+            item.addEventListener("click", (event) => {
+                if (item.className === 'red') {
+                    body.style.backgroundColor = 'rgb(220,126,126)';
+                }
+                if ( item.className === 'green') {
+                    body.style.backgroundColor = 'green';
+                }
+                if (item.className === 'white') {
+                    body.style.backgroundColor = '#dbbbba';
+                }
+                if (event.target.className === 'yellow') {     // we can also write event.target.className  in the place of item.className
+                    body.style.backgroundColor = 'yellow';
+                }
+            })
+            item.addEventListener("dblclick", (event) => {
+                // if (event.type === 'dblclick') {
+                //     body.style.backgroundColor = 'black';
+                // }
+                body.style.backgroundColor = 'black';
+            })
+        })
+    </script>
+</body>
+
+</html>
