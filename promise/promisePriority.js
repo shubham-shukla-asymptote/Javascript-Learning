@@ -124,4 +124,4 @@ fetch('https://api.github.com/users/hiteshchoudhary').then((response)=>{
 
 
 
-// see here that the promise code first run from fetch and settimeout run after that 
+// see here that the promise code first run from fetch and settimeout run after that beacuse of that the fetch queue have higher priority than callbackFunction queue
