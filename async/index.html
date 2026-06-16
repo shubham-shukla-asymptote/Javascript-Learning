@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Async</title>
+</head>
+
+<body style="background-color: #414141; color:aliceblue">
+    <h1 class="chai">Chai Aur Javascript</h1>
+    <button id="start">Start</button>
+
+    <button id="stop">Stop</button>
+
+    <script>
+        let interval;
+        let printName=(str)=>{
+            console.log(str,Date.now().toLocaleString());
+
+        }
+        
+        // let interval=setInterval(printName,3000,"Shubham")
+        // console.log(typeof(interval))// number
+        
+        let start=document.querySelector('#start')
+        let stop=document.querySelector('#stop')
+       let arr=[start,stop]
+       arr.forEach((item)=>{
+        item.addEventListener('click',(e)=>{
+            if(e.target.id==='start'){
+                if(!interval){ 
+                     interval=setInterval(printName,3000,"Shubham")}
+             }
+            if(e.target.id==='stop'){
+                clearInterval(interval) 
+                interval=null;
+            }
+        })
+       })
+        
+    </script>
+</body>
+
+</html>

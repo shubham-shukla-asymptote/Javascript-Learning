@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>chai aur code | Dom</title>
+</head>
+<body style=" background-color: #212121; color:#fff">
+    <ul class="language">
+        <li>javascript</li>
+
+    </ul>
+    <script>
+    //    function addLanguage(langName){
+    //         let li=document.createElement('li')
+    //     li.innerHTML=`${langName}`
+    //    document.querySelector('.language').appendChild(li);
+    //     }
+    //     addLanguage("python")  // this above function have a problem that every time the function call it trvel whole tree which is not optimize
+    //     addLanguage('java')
+    //     addLanguage('Ruby')
+
+        function addOptiLanguage(langName){
+            let li=document.createElement('li')
+            li.appendChild(document.createTextNode(langName))
+            document.querySelector('.language').appendChild(li)
+
+
+        }
+        addOptiLanguage("python")
+        addOptiLanguage("Typescript")
+        addOptiLanguage("Ruby")
+
+        let secondLang=document.querySelector("li:nth-child(2)")
+        let newLi=document.createElement('li')
+        newLi.textContent="Mojo"
+        secondLang.replaceWith(newLi)
+
+        // you can also chage whole html of that tag li
+
+        let firstLang=document.querySelector('li:first-child')
+        firstLang.outerHTML="<li>typescript</li>"
+          // remove
+           let lastlang=document.querySelector('li:last-child')
+           lastlang.remove()
+
+
+    </script>
+</body>
+</html>

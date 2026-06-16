@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Element Manipulation</title>
+
+</head>
+<body>
+    <div class="parent">
+        <p class="child">Sunday</p>
+        <p class="child">Monday</p>
+        <p class="child">Tuesday</p>
+        <p class="child">Wednesday</p>
+    </div>
+    <script>
+        let body=document.querySelector('body')
+        body.style.backgroundColor="#212121"
+        body.style.color="#fff"
+        let parent=document.querySelector('.parent')
+        // console.log(parent);
+       let children=parent.children
+    //    let ChildrenArr=Array.from(children);
+    //    ChildrenArr.forEach(element => {
+    //     console.log(element.innerText)
+    //     element.style.color="orange"
+    //     element.style.backgroundColor='green'
+        
+    //    });
+    //    console.log(parent.firstElementChild)
+    //    console.log(parent.lastElementChild)
+       let day=document.querySelector('.child')
+    //    console.log(day.parentElement)
+
+console.log("Nodes: ",parent.childNodes) 
+// when you press enter one node added in parent node
+console.log(day.nextElementSibling)
+       
+    </script>
+    
+</body>
+</html>
