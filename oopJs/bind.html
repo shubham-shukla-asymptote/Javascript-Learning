@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>React</title>
+</head>
+<body>
+    <button>Button clicked</button>
+    <script>
+        class React{
+           constructor(){
+            this.library="react"
+            this.server="https://localhost:300"
+           document
+           .querySelector('button')
+           .addEventListener('click',this.handleClicked.bind(this))
+           }
+           handleClicked(){
+            console.log("click handled")
+            // console.log(this)  // we have getting the button tag
+            console.log(this.server)// undefined   // after using bind our code no give undefined here 
+
+           }
+
+
+        }
+        const app=new React()
+    </script>
+    
+</body>
+</html>
