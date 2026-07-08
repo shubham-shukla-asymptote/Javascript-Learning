@@ -10,13 +10,13 @@ const play={
 }
 // console.log(Object.keys(play)); /// it is give an array of keys of object
 // console.log(Object.values(play));// it give us an array of the values 
-// function makeUser(name,age){
-//     return {
-//         name,age
-//     }
+function makeUser(name,age){
+    return {
+        name,age
+    }
 
-// }
-// console.log(makeUser("shubham",20));
+}
+console.log(makeUser("shubham",20));
 // for(key in play){
 //     console.log(key);
 // }

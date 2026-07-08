@@ -14,16 +14,16 @@
 // // // we can write  without holding into varible
 
 // // // when we have to recieve data from network 
-// // let promisetwo = new Promise(function (resolve, reject) {
+let promisetwo = new Promise(function (resolve, reject) {
 
-// //     setTimeout(function () {
-// //         console.log('promise one run')
-// //         resolve({ "username": "shubham ", "Email": "chai@example.com" })
-// //     }, 1000)
-// // })
-// // promisetwo.then(function (user) {
-// //     console.log(user)
-// // })
+    setTimeout(function () {
+        console.log('promise one run')
+        resolve({ "username": "shubham ", "Email": "chai@example.com" })
+    }, 1000)
+})
+promisetwo.then(function (user) {
+    console.log(user)
+})
 // // let promiseThree = new Promise((resolve, reject) => {
 // //     setTimeout(() => {
 // //         let error = true;

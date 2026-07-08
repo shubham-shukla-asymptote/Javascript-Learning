@@ -39,4 +39,4 @@ myFunc();
 ```
 - At first glance, it might seem unintuitive that this code still works. In some programming languages, the local variables within a function exist for just the duration of that function's execution. Once makeFunc() finishes executing, you might expect that the name variable would no longer be accessible. However, because the code still works, this is obviously not the case in JavaScript.
 - The instance of displayName maintains a reference to its lexical environment, within which the variable name exists.
-- The reason is that functions in JavaScript form closures
+- The reason is that functions in JavaScript form closures 
